@@ -21,11 +21,11 @@
 |--:|---|---|---|
 | Anja | DPS | DPS | DPS |
 | Neutron | Heal FB | Heal FB | Heal FB |
-| Papa | DPS | DPS | DPS |
+| Papa | DPS | DPS | Alac |
 | Peter | DPS | DPS | DPS | 
 | Rasp | DPS | DPS | DPS | 
 | Stan | Quick | Quick | Quick |
-| Waffle | Alac | Alac | Alac |
+| Waffle | Alac | Alac | DPS |
 | Zil | Heal Alac | Heal Alac | Heal Alac |
 |||||
 | Fill 1 | DPS | DPS | DPS |
