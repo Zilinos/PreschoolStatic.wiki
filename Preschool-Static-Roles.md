@@ -89,26 +89,26 @@
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB | Heal FB Tank | Heal FB |
-| Papa | DPS | Alarage | DPS |
+| Papa | DPS | Alarage | DD - Lamp |
 | Peter | Quickness | Heal FB Tank | Quickness |
 | Rasp | DPS | Alarage | Kiter |
 | Stan | DPS | Alarage | DD - Lamp |
 | Waffle | DPS | Alarage | DPS - Mat Kiter |
 | Zil | Heal Alac | Alarage | Heal Alac - Lamp 3 |
 |||||
-| Fill 1 | DPS | DPS | Lamp |
+| Fill 1 | DPS | DPS | DPS |
 | Fill 2 | DPS | DPS | DPS |
 
 ## Wing 7 - Key of Ashadim
 
 || Adina | Sabir | Qadim the Peerless |
 |--:|---|---|---|
-| Anja | DPS | DPS | DPS |
+| Anja | DPS | DPS | Alac |
 | Neutron | Heal FB | Heal FB | Heal FB |
 | Papa | DPS | DPS | DPS |
-| Peter | DPS | DPS | DPS |
-| Rasp | Alac | Alac | Alac |
-| Stan | DPS | DPS | DPS |
+| Peter | DPS | DPS | Pylon|
+| Rasp | Alac | Alac | Pylon |
+| Stan | DPS | DPS | Pylon |
 | Waffle | Alac | Alac | Alac |
 | Zil | Heal Quick | Heal Quick | Heal Quick |
 |||||
