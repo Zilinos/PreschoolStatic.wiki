@@ -1,6 +1,6 @@
 ## Wing 1 - Spirit Vale
 
-| Vale Guardian | Gorseval | Sabetha |
+|| Vale Guardian | Gorseval | Sabetha |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB Tank | Heal FB Tank | Heal FB |
@@ -17,7 +17,7 @@
 
 ## Wing 2 - Salvation Pass 
 
-| Sloth | Trio | Matthias |
+|| Sloth | Trio | Matthias |
 |--:|---|---|---|
 | Anja | DPS | DPS | DPS |
 | Neutron | Heal FB | Heal FB | Heal FB |
@@ -34,7 +34,7 @@
 
 ## Wing 3 - Stronghold of the Faithful
 
-| Escort | Keep Construct | Xera |
+|| Escort | Keep Construct | Xera |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB (Tower) | Heal FB | Heal FB |
@@ -51,7 +51,7 @@
 
 ## Wing 4 - Bastion of the Penitent
 
-| Cairn | Mursaat Overseer | Samarog | Deimos | 
+|| Cairn | Mursaat Overseer | Samarog | Deimos | 
 |--:|---|---|---|---|
 | Anja | DPS | DPS | DPS | DPS |
 | Neutron | Heal FB Tank | Heal FB Tank | Heal FB | Heal FB |
@@ -68,7 +68,7 @@
 
 ## Wing 5 - Hall of Chains
 
-| Soulless Horror | River | Statues | Dhuum | 
+|| Soulless Horror | River | Statues | Dhuum | 
 |--:|---|---|---|---|
 | Anja | Alac | Alac | Alac | Alac |
 | Neutron | Heal FB Tank | Heal FB (Desmina) | Heal FB | Heal FB Tank |
@@ -85,7 +85,7 @@
 
 ## Wing 6 - Mythwright Gambit
 
-| Conjured Amalgamate | Twin Largos | Qadim |
+|| Conjured Amalgamate | Twin Largos | Qadim |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB | Heal FB Tank | Heal FB |
@@ -101,7 +101,7 @@
 
 ## Wing 7 - Key of Ashadim
 
-| Adina | Sabir | Qadim the Peerless |
+|| Adina | Sabir | Qadim the Peerless |
 |--:|---|---|---|
 | Anja | DPS | DPS | DPS |
 | Neutron | Heal FB | Heal FB | Heal FB |
