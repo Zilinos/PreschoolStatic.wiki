@@ -1,15 +1,15 @@
 ## Wing 1 - Spirit Vale
 
-|| Vale Guardian | Gorseval | Sabetha |
+| Vale Guardian | Gorseval | Sabetha |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB Tank | Heal FB Tank | Heal FB |
 | Papa | DPS | DPS | DPS |
 | Peter | Quick | Quick | Quick |
-| Rasp | Heal Alac | Heal Alac | Heal Alac |
+| Rasp | cDPS | DPS | DPS |
 | Stan | cDPS | DPS | DPS |
 | Waffle | DPS | DPS | DPS |
-| Zil | cDPS | DPS | DPS |
+| Zil | Heal Alac | Heal Alac | Heal Alac |
 |||||
 | Fill 1 | DPS | DPS | DPS |
 | Fill 2 | DPS | DPS | DPS |
@@ -17,7 +17,7 @@
 
 ## Wing 2 - Salvation Pass 
 
-|| Sloth | Trio | Matthias |
+| Sloth | Trio | Matthias |
 |--:|---|---|---|
 | Anja | DPS | DPS | DPS |
 | Neutron | Heal FB | Heal FB | Heal FB |
@@ -34,7 +34,7 @@
 
 ## Wing 3 - Stronghold of the Faithful
 
-|| Escort | Keep Construct | Xera |
+| Escort | Keep Construct | Xera |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB (Tower) | Heal FB | Heal FB |
@@ -51,15 +51,15 @@
 
 ## Wing 4 - Bastion of the Penitent
 
-|| Cairn | Mursaat Overseer | Samarog | Deimos | 
+| Cairn | Mursaat Overseer | Samarog | Deimos | 
 |--:|---|---|---|---|
-| Anja | Alac | Alac | Alac | Alac |
+| Anja | DPS | DPS | DPS | DPS |
 | Neutron | Heal FB Tank | Heal FB Tank | Heal FB | Heal FB |
 | Papa | DPS | DPS | DPS | DPS |
 | Peter | DPS | DPS | DPS | DPS |
 | Rasp | Heal Alac | Heal Alac | Heal Alac | Heal Alac |
 | Stan | Quick | Quick | Quick | Quick |
-| Waffle | DPS | DPS | DPS | DPS |
+| Waffle | Alac | Alac | Alac | Alac |
 | Zil | DPS | DPS | DPS | Hand Kite |
 ||||||
 | Fill 1 | DPS | DPS | DPS | DPS |
@@ -68,16 +68,16 @@
 
 ## Wing 5 - Hall of Chains
 
-|| Soulless Horror | River | Statues | Dhuum | 
+| Soulless Horror | River | Statues | Dhuum | 
 |--:|---|---|---|---|
-| Anja | DPS | DPS | DPS | DPS |
+| Anja | Alac | Alac | Alac | Alac |
 | Neutron | Heal FB Tank | Heal FB (Desmina) | Heal FB | Heal FB Tank |
 | Papa | DPS | DPS | DPS | DPS |
 | Peter | DPS | DPS | DPS | DPS |
 | Rasp | Druid (Pusher) | Druid | DPS | Kiter |
-| Stan | Quick | Quick | Quick | Quick |
+| Stan | DPS | DPS | DPS | DPS |
 | Waffle | Alac | Alac | Alac | Alac |
-| Zil | Heal Alac Tank | Heal Alac (Desmina) | Heal Alac | Heal Alac |
+| Zil | Heal Quick Tank | Heal Quick (Desmina) | Heal Quick | Heal Quick |
 ||||||
 | Fill 1 | DPS | DPS | DPS | DPS |
 | Fill 2 | DPS | DPS | DPS | DPS |
@@ -85,16 +85,32 @@
 
 ## Wing 6 - Mythwright Gambit
 
-|| Conjured Amalgamate | Twin Largos | Qadim |
+| Conjured Amalgamate | Twin Largos | Qadim |
 |--:|---|---|---|
 | Anja | Alac | Alac | Alac |
 | Neutron | Heal FB | Heal FB Tank | Heal FB |
 | Papa | DPS | Alarage | DPS |
-| Peter | Quickness | Heal FB Tank | Heal FB |
-| Rasp | DPS (Tower) | Alarage | Kiter |
+| Peter | Quickness | Heal FB Tank | Quickness |
+| Rasp | DPS | Alarage | Kiter |
 | Stan | DPS | Alarage | DD - Lamp |
 | Waffle | DPS | Alarage | DPS - Mat Kiter |
-| Zil | Heal Alac | Alarage | DD - Lamp |
+| Zil | Heal Alac | Alarage | Heal Alac - Lamp 3 |
 |||||
-| Fill 1 | DPS | DPS | Alac |
+| Fill 1 | DPS | DPS | Lamp |
+| Fill 2 | DPS | DPS | DPS |
+
+## Wing 7 - Key of Ashadim
+
+| Adina | Sabir | Qadim the Peerless |
+|--:|---|---|---|
+| Anja | DPS | DPS | DPS |
+| Neutron | Heal FB | Heal FB | Heal FB |
+| Papa | DPS | DPS | DPS |
+| Peter | Quickness | Heal FB Tank | Quickness |
+| Rasp | Alac | Alac | Alac |
+| Stan | DPS | DPS | DPS |
+| Waffle | Alac | Alac | Alac |
+| Zil | Heal Quick | Heal Quick | Heal Quick |
+|||||
+| Fill 1 | DPS | DPS | DPS |
 | Fill 2 | DPS | DPS | DPS |
