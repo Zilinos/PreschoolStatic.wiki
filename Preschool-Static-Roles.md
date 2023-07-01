@@ -106,7 +106,7 @@
 | Anja | DPS | DPS | DPS |
 | Neutron | Heal FB | Heal FB | Heal FB |
 | Papa | DPS | DPS | DPS |
-| Peter | Quickness | Heal FB Tank | Quickness |
+| Peter | DPS | DPS | DPS |
 | Rasp | Alac | Alac | Alac |
 | Stan | DPS | DPS | DPS |
 | Waffle | Alac | Alac | Alac |
